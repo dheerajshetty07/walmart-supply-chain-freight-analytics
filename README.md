@@ -8,7 +8,7 @@ This project analyzes the U.S. Department of Transportation's **Freight Analysis
 
 This was a Business Intelligence final project. The repository holds the presentation, slide images, dashboard files and data documentation.
 
-![Title Slide](images/slides/slide1.png)
+![Title Slide](https://github.com/dheerajshetty07/walmart-supply-chain-freight-analytics/blob/main/images/slides/Slide1.PNG?raw=true)
 
 ---
 
