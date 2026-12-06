@@ -4,8 +4,6 @@
 
 This project analyzes the U.S. Department of Transportation's **Freight Analysis Framework (FAF)** to help logistics companies, supply chain operators and Walmart's supply chain team understand how consumer goods move across the country. Using Tableau, we built an interactive dashboard and a set of analyses on freight origins, interstate corridors, commodity value, shipping distance, transportation mode and long-term trade trends. The findings feed into recommendations on distribution network design, mode selection and capacity planning.
 
-**Team Eagle Eye:** Fahima Alizada · Marco Capoccia · Gabriela Gismondi · Viraj Pande · Dheeraj Shetty
-
 This was a Business Intelligence final project. The repository holds the presentation, slide images, dashboard files and data documentation.
 
 ![Title Slide](https://github.com/dheerajshetty07/walmart-supply-chain-freight-analytics/blob/main/images/slides/Slide1.PNG?raw=true)
