@@ -23,7 +23,7 @@ This project asks five questions:
 4. Which transportation modes carry the most volume and value?
 5. How is trade evolving, and what does the forecast mean for future capacity?
 
-![Agenda](images/slides/slide2.png)
+![Agenda](https://github.com/dheerajshetty07/walmart-supply-chain-freight-analytics/blob/main/images/slides/Slide2.PNG?raw=true)
 
 ---
 
@@ -44,7 +44,7 @@ The key metrics behind these aims:
 | Trade type (domestic vs. import) | U.S. map and pie chart | Separates domestic distribution from international sourcing |
 | Freight distribution | U.S. map | Highlights geographic logistics hotspots |
 
-![Project Objectives](images/slides/slide3.png)
+![Project Objectives](https://github.com/dheerajshetty07/walmart-supply-chain-freight-analytics/blob/main/images/slides/Slide3.PNG?raw=true)
 
 ---
 
@@ -69,7 +69,7 @@ FAF combines data sources such as the Commodity Flow Survey and international tr
 - Tons and value measure different things. Tons shows physical load on the network. Value shows economic importance. Many findings below depend on comparing the two.
 - FAF data is modeled and estimated, not a count of every shipment. Treat it as a reliable view of patterns rather than exact shipment-level truth.
 
-![Data Overview](images/slides/slide4.png)
+![Data Overview](https://github.com/dheerajshetty07/walmart-supply-chain-freight-analytics/blob/main/images/slides/Slide4.PNG?raw=true)
 
 ---
 
@@ -83,7 +83,7 @@ Origin volume shows where supply is concentrated. For a retailer, it points to t
 
 **Visualization:** U.S. map of freight volume by origin state (2023, tons).
 
-![Freight Volume by Origin State](images/slides/slide5.png)
+![Freight Volume by Origin State](https://github.com/dheerajshetty07/walmart-supply-chain-freight-analytics/blob/main/images/slides/Slide5.PNG?raw=true)
 
 ### 2. How Freight Flows: Interstate Corridors
 
@@ -93,7 +93,7 @@ Origin totals don't show where freight goes. Origin-destination pairs identify t
 
 **Visualization:** Bar chart of top interstate freight corridors by volume (2023).
 
-![Interstate Corridors](images/slides/slide6.png)
+![Interstate Corridors](https://github.com/dheerajshetty07/walmart-supply-chain-freight-analytics/blob/main/images/slides/Slide6.PNG?raw=true)
 
 ### 3. What Moves: Commodities Relevant to Walmart
 
@@ -105,8 +105,8 @@ The FAF covers everything from coal to pharmaceuticals, and most of it is not re
 
 **Visualization:** Leading commodities by trade value, then by trade volume (2023).
 
-![Commodities by Value](images/slides/slide7.png)
-![Commodities by Volume](images/slides/slide8.png)
+![Commodities by Value](https://github.com/dheerajshetty07/walmart-supply-chain-freight-analytics/blob/main/images/slides/Slide7.PNG?raw=true)
+![Commodities by Volume](https://github.com/dheerajshetty07/walmart-supply-chain-freight-analytics/blob/main/images/slides/Slide8.PNG?raw=true)
 
 ### 4. How Far It Travels: Distance Analysis
 
@@ -118,8 +118,8 @@ Distance is one of the most useful variables for network design, because it link
 
 **Visualization:** Total freight value and volume by distance band (2023).
 
-![Value by Distance](images/slides/slide9.png)
-![Volume by Distance](images/slides/slide10.png)
+![Value by Distance](https://github.com/dheerajshetty07/walmart-supply-chain-freight-analytics/blob/main/images/slides/Slide9.PNG?raw=true)
+![Volume by Distance](https://github.com/dheerajshetty07/walmart-supply-chain-freight-analytics/blob/main/images/slides/Slide10.PNG?raw=true)
 
 ### 5. How It Moves: Transportation Mode
 
@@ -133,8 +133,8 @@ The practical reading is that no single mode wins. Water supports international 
 
 **Visualization:** Pie charts of mode share by volume and by value.
 
-![Mode by Volume](images/slides/slide11.png)
-![Mode by Value](images/slides/slide12.png)
+![Mode by Volume](https://github.com/dheerajshetty07/walmart-supply-chain-freight-analytics/blob/main/images/slides/Slide11.PNG?raw=true)
+![Mode by Value](https://github.com/dheerajshetty07/walmart-supply-chain-freight-analytics/blob/main/images/slides/Slide12.PNG?raw=true)
 
 ### 6. How Trade Is Changing: Yearly Evolution and Forecast
 
@@ -144,7 +144,7 @@ Network investments last for years, so past trends and forecasts matter as much 
 
 **Visualization:** Line chart of trade value and volume over time, including FAF forecasts to 2050.
 
-![Yearly Evolution of Trade](images/slides/slide13.png)
+![Yearly Evolution of Trade](https://github.com/dheerajshetty07/walmart-supply-chain-freight-analytics/blob/main/images/slides/Slide13.PNG?raw=true)
 
 ---
 
@@ -157,7 +157,7 @@ Network investments last for years, so past trends and forecasts matter as much 
 - **High-value goods drive trends:** electronics and pharmaceuticals carry disproportionate economic weight.
 - **Recovery is strong:** value has grown steadily since the 2020 dip, and forecasts keep rising.
 
-![Key Findings](images/slides/slide14.png)
+![Key Findings](https://github.com/dheerajshetty07/walmart-supply-chain-freight-analytics/blob/main/images/slides/Slide14.PNG?raw=true)
 
 **Recommendations:**
 
@@ -168,7 +168,7 @@ Network investments last for years, so past trends and forecasts matter as much 
 | Use trucks and pipelines for domestic flows and sustain water partnerships for imports | Matches each mode to its strength |
 | Monitor long-term trade value growth | Helps anticipate capacity limits and align capital investment with fast-growing segments |
 
-![Recommendations](images/slides/slide15.png)
+![Recommendations](https://github.com/dheerajshetty07/walmart-supply-chain-freight-analytics/blob/main/images/slides/Slide15.PNG?raw=true)
 
 ---
 
@@ -180,7 +180,7 @@ Network investments last for years, so past trends and forecasts matter as much 
 
 The main lesson is that metadata management is half the work in public-data BI projects. Lookup tables for geography, commodity and mode are as important as the facts table.
 
-![Challenges Faced](images/slides/slide16.png)
+![Challenges Faced](https://github.com/dheerajshetty07/walmart-supply-chain-freight-analytics/blob/main/images/slides/Slide16.PNG?raw=true)
 
 ---
 
@@ -188,7 +188,7 @@ The main lesson is that metadata management is half the work in public-data BI p
 
 The dashboard combines the tree map, pie charts, line chart and U.S. map in one view, with filters so stakeholders can explore by commodity, mode, trade type and year.
 
-![Dashboard](images/slides/slide17.png)
+![Dashboard](https://github.com/dheerajshetty07/walmart-supply-chain-freight-analytics/blob/main/images/slides/Slide17.PNG?raw=true)
 
 ---
 
@@ -199,7 +199,7 @@ The dashboard combines the tree map, pie charts, line chart and U.S. map in one 
 - FAF contains no cost data, so recommendations rely on distance, weight and value as proxies for cost.
 - **Next steps:** add transportation cost or fuel data, run a scenario analysis for distribution center placement, and add a ton-miles view.
 
-![Thank You](images/slides/slide18.png)
+![Thank You](https://github.com/dheerajshetty07/walmart-supply-chain-freight-analytics/blob/main/images/slides/Slide18.PNG?raw=true)
 
 ---
 
