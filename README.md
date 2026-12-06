@@ -202,3 +202,8 @@ The dashboard combines the tree map, pie charts, line chart and U.S. map in one 
 ---
 
 ## Repository Structure
+walmart-supply-chain-freight-analytics/
+├── README.md
+├── data/metadata/FAF5_metadata.xlsx
+├── presentation/Business-Intelligence-Final-Project.pdf
+└── images/slides
